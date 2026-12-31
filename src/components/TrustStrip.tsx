@@ -14,7 +14,7 @@ const items: TrustItem[] = [
     icon: Award,
     title: "Salvation Army",
     sub: "Letter of Recognition",
-    image: "/salvation-army-letter.png",
+    image: "/salvation-army-letter.jpeg",
   },
   {
     icon: Code2,

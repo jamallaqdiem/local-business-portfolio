@@ -74,7 +74,7 @@ export function Contact({ prefilledStyle, requestTick = 0 }: ContactProps) {
           <p className="mt-3 text-slate-300">
             Based in South East Hampshire. Drop me your details below or send a
             quick WhatsApp — happy to give you a free, no-pressure review of
-            your current site.
+            your site.
           </p>
 
           <div className="mt-8 space-y-4">

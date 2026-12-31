@@ -8,17 +8,30 @@ export function Hero() {
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-3.5 py-1 text-xs font-medium text-sky-300">
             <MapPin className="h-3.5 w-3.5" />
             Based in Southsea • Serving South East Hampshire & the South Coast
+            businesses
+          </div>
+          <div className="flex items-center gap-4 mb-6">
+            <img
+              src="/jamal-headshot.jpeg"
+              alt="Jamal Laqdiem"
+              className="w-16 h-16 rounded-full object-cover border-2 border-sky-400/50"
+            />
+            <div>
+              <p className="font-semibold text-white">Jamal Laqdiem</p>
+              <p className="text-sm text-slate-400">
+                Software Engineer · Southsea
+              </p>
+            </div>
           </div>
 
           <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-6xl">
-            Websites that turn{" "}
-            <span className="text-sky-400"> ads into real customers.</span>
+            Fast local websites built to{" "}
+            <span className="text-sky-300"> bring more jobs.</span>
           </h1>
 
           <p className="mt-5 text-lg leading-relaxed text-slate-300">
-            I’m Jamal Laqdiem — a local software engineer designing, hosting,
-            and managing fast, mobile-first websites built to convert traffic
-            from{" "}
+            I design, host, and manage fast, mobile-first websites built to
+            convert traffic from{" "}
             <span className="font-semibold text-white">
               Google Ads, Meta Ads, and TikTok Ads
             </span>{" "}
